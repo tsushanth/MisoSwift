@@ -1,0 +1,354 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		031F4A26C283E1853640C342 /* MisoStreamingPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20907D472F517499F4E3D61B /* MisoStreamingPlayer.swift */; };
+		2A333D8F68335E85909B93BE /* VoicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21599A4AC1CA329F0049E749 /* VoicesView.swift */; };
+		5E0E98F379837AC1F970BD4E /* MisoRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A606B436FC680D820059262F /* MisoRecorder.swift */; };
+		5E3AACF2624A624EA0EC836D /* MisoSwiftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA273700913DB9FDA73F0814 /* MisoSwiftApp.swift */; };
+		AB6740271808F850D8AE7770 /* PlaygroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 876AA67BB14B7AF5DACA1F7C /* PlaygroundView.swift */; };
+		C4CB603AC002052C375C6663 /* MisoModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28F2707A72904752A624212C /* MisoModels.swift */; };
+		C8DE1291FAEBDBE4A69D6709 /* MisoClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFC213256895215A64D85995 /* MisoClient.swift */; };
+		D2F5E7C89B782A05B57549A5 /* MockMisoClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 442CB90D72B9E0B47296C9D2 /* MockMisoClient.swift */; };
+		DDEDE0C9C035FCEBC8DEF01E /* RootTabs.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD189DE83E3668AF3E02F604 /* RootTabs.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		20907D472F517499F4E3D61B /* MisoStreamingPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MisoStreamingPlayer.swift; sourceTree = "<group>"; };
+		21599A4AC1CA329F0049E749 /* VoicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoicesView.swift; sourceTree = "<group>"; };
+		28F2707A72904752A624212C /* MisoModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MisoModels.swift; sourceTree = "<group>"; };
+		442CB90D72B9E0B47296C9D2 /* MockMisoClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockMisoClient.swift; sourceTree = "<group>"; };
+		876AA67BB14B7AF5DACA1F7C /* PlaygroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaygroundView.swift; sourceTree = "<group>"; };
+		8D6114037024A5A1DAC197E2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A606B436FC680D820059262F /* MisoRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MisoRecorder.swift; sourceTree = "<group>"; };
+		B15A0D96C6487B6E9E07EA22 /* MisoSwift.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MisoSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA273700913DB9FDA73F0814 /* MisoSwiftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MisoSwiftApp.swift; sourceTree = "<group>"; };
+		EFC213256895215A64D85995 /* MisoClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MisoClient.swift; sourceTree = "<group>"; };
+		FD189DE83E3668AF3E02F604 /* RootTabs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabs.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1A45395E5CE364F7F7E49AAA /* MisoSDK */ = {
+			isa = PBXGroup;
+			children = (
+				EFC213256895215A64D85995 /* MisoClient.swift */,
+				28F2707A72904752A624212C /* MisoModels.swift */,
+				442CB90D72B9E0B47296C9D2 /* MockMisoClient.swift */,
+			);
+			path = MisoSDK;
+			sourceTree = "<group>";
+		};
+		56C186F9121E5F179056A476 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				A606B436FC680D820059262F /* MisoRecorder.swift */,
+				20907D472F517499F4E3D61B /* MisoStreamingPlayer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		6F8C18A05A7DDC16621204DF /* MisoSwift */ = {
+			isa = PBXGroup;
+			children = (
+				8D6114037024A5A1DAC197E2 /* Info.plist */,
+				DA273700913DB9FDA73F0814 /* MisoSwiftApp.swift */,
+				56C186F9121E5F179056A476 /* Audio */,
+				1A45395E5CE364F7F7E49AAA /* MisoSDK */,
+				FCE3FBEA60918EEDB614EC00 /* Views */,
+			);
+			path = MisoSwift;
+			sourceTree = "<group>";
+		};
+		A89C9E2E9AEAFFB1BEDCABF8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B15A0D96C6487B6E9E07EA22 /* MisoSwift.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA6D5CBA57D91A009DE20D51 = {
+			isa = PBXGroup;
+			children = (
+				6F8C18A05A7DDC16621204DF /* MisoSwift */,
+				A89C9E2E9AEAFFB1BEDCABF8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FCE3FBEA60918EEDB614EC00 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				876AA67BB14B7AF5DACA1F7C /* PlaygroundView.swift */,
+				FD189DE83E3668AF3E02F604 /* RootTabs.swift */,
+				21599A4AC1CA329F0049E749 /* VoicesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		12C57929C285E24E06115316 /* MisoSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DA789A45335DB5B6E5CA75B /* Build configuration list for PBXNativeTarget "MisoSwift" */;
+			buildPhases = (
+				552397262FE0A9E7A5213965 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MisoSwift;
+			packageProductDependencies = (
+			);
+			productName = MisoSwift;
+			productReference = B15A0D96C6487B6E9E07EA22 /* MisoSwift.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		876CD9BE9A6195DE3CBB2B7E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					12C57929C285E24E06115316 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E605334E4020EB83DC3CB8B5 /* Build configuration list for PBXProject "MisoSwift" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FA6D5CBA57D91A009DE20D51;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				12C57929C285E24E06115316 /* MisoSwift */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		552397262FE0A9E7A5213965 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8DE1291FAEBDBE4A69D6709 /* MisoClient.swift in Sources */,
+				C4CB603AC002052C375C6663 /* MisoModels.swift in Sources */,
+				5E0E98F379837AC1F970BD4E /* MisoRecorder.swift in Sources */,
+				031F4A26C283E1853640C342 /* MisoStreamingPlayer.swift in Sources */,
+				5E3AACF2624A624EA0EC836D /* MisoSwiftApp.swift in Sources */,
+				D2F5E7C89B782A05B57549A5 /* MockMisoClient.swift in Sources */,
+				AB6740271808F850D8AE7770 /* PlaygroundView.swift in Sources */,
+				DDEDE0C9C035FCEBC8DEF01E /* RootTabs.swift in Sources */,
+				2A333D8F68335E85909B93BE /* VoicesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		53CB7969A6CD443A378515DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		551548353715E6267FEB3A3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		62DB13EBD588CF96D160C07A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = MisoSwift/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.misoswift.MisoSwift;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FE54F3F02EA5A07543496D77 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = MisoSwift/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.misoswift.MisoSwift;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8DA789A45335DB5B6E5CA75B /* Build configuration list for PBXNativeTarget "MisoSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62DB13EBD588CF96D160C07A /* Debug */,
+				FE54F3F02EA5A07543496D77 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E605334E4020EB83DC3CB8B5 /* Build configuration list for PBXProject "MisoSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53CB7969A6CD443A378515DB /* Debug */,
+				551548353715E6267FEB3A3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 876CD9BE9A6195DE3CBB2B7E /* Project object */;
+}
