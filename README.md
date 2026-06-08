@@ -1,5 +1,9 @@
 # MisoSwift
 
+<p align="center">
+  <img src="docs/demo.gif" alt="MisoSwift demo" width="280" />
+</p>
+
 A draft iOS SDK shape for [Miso Labs](https://www.misolabs.ai/blog/miso-tts-8b)'
 [Miso One](https://miso-one.com) emotive TTS model, plus a SwiftUI demo
 app that exercises every endpoint end-to-end against a mock backend.
